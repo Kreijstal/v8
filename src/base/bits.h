@@ -10,11 +10,16 @@
 
 #include "src/base/base-export.h"
 #include "src/base/macros.h"
-#if V8_CC_MSVC
+#if V8_OS_WIN
 #include <intrin.h>
-#endif
-#if V8_OS_WIN32
 #include "src/base/win32-headers.h"
+#endif
+
+#if V8_CC_MINGW
+#undef RotateLeft32
+#undef RotateLeft64
+#undef RotateRight32
+#undef RotateRight64
 #endif
 
 namespace v8 {

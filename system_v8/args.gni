@@ -1,0 +1,9 @@
+
+# MSYS2 system V8: producer and consumer must share an exact SDK interface.
+declare_args() {
+  use_system_v8 = false
+  system_v8_manifest = ""
+  system_v8_pkg_config = "pkg-config"
+  system_v8_module = "v8-c159"
+  system_v8_runtime = "ucrt64"
+}

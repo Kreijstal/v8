@@ -65,7 +65,7 @@ class V8_NODISCARD PerThreadAssertScope
   PerThreadAssertScope(const PerThreadAssertScope&) = delete;
   PerThreadAssertScope& operator=(const PerThreadAssertScope&) = delete;
 
-  V8_EXPORT_PRIVATE static bool IsAllowed();
+  static bool IsAllowed();
 
   void Release();
 
