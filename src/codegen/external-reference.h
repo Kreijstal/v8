@@ -615,7 +615,7 @@ class ExternalReference {
   template <typename SubjectChar, typename PatternChar>
   static ExternalReference search_string_raw();
 
-  V8_EXPORT_PRIVATE static ExternalReference FromRawAddress(Address address) {
+  static ExternalReference FromRawAddress(Address address) {
     // Use unchecked constructor.
     return ExternalReference{address, nullptr};
   }
