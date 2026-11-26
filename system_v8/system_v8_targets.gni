@@ -233,6 +233,9 @@ group("system_v8_perfetto") {
   public_configs = [ ":system_v8_perfetto_link" ]
   public_deps = [ ":system_v8_runtime" ]
 }
+group("v8_tracing") {
+  public_deps = [ ":system_v8_perfetto" ]
+}
 
 foreach(_name,
         [
