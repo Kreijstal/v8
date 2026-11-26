@@ -45,7 +45,7 @@ class DiyFp {
   }
 
   // this = this * other.
-  V8_BASE_EXPORT void Multiply(const DiyFp& other) {
+  void Multiply(const DiyFp& other) {
     *this = Times(*this, other);
   }
 
