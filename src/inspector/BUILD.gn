@@ -3,6 +3,14 @@
 # found in the LICENSE file.
 
 import("../../gni/v8.gni")
+import("../../system_v8/args.gni")
+
+if (use_system_v8) {
+  # The SDK ships v8-inspector.h and the generated inspector/*.h.
+  group("inspector_headers") {
+    public_deps = [ "../..:v8_headers" ]
+  }
+} else {
 
 _inspector_protocol = v8_path_prefix + "/third_party/inspector_protocol"
 import("$_inspector_protocol/inspector_protocol.gni")
@@ -202,3 +210,4 @@ group("v8_generated_cc_files") {
 
   deps = [ ":protocol_generated_sources" ]
 }
+}  # if (use_system_v8) else
